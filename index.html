@@ -1,145 +1,173 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="icon.png" type="image/png" />
-    <title>Ed Wantuil - Criando, Compartilhando e Evoluindo</title>
-
-    <!-- Meta Description -->
-    <meta name="description" content="Ed Wantuil - Criando, compartilhando e evoluindo na tecnologia. Acesse artigos, vídeos e projetos sobre desenvolvimento e carreira.">
-
-    <!-- SEO Keywords -->
-    <meta name="keywords" content="Ed Wantuil, tecnologia, programação, desenvolvimento, artigos, YouTube, carreira, software">
-
-    <!-- Open Graph para redes sociais -->
-    <meta property="og:title" content="Ed Wantuil" />
-    <meta property="og:description" content="Criando. Compartilhando. Evoluindo na tecnologia." />
-    <meta property="og:image" content="https://seusite.com/profile.webp" />
-    <meta property="og:url" content="https://seusite.com" />
-    <meta property="og:type" content="website" />
-
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Ed Wantuil" />
-    <meta name="twitter:description" content="Criando. Compartilhando. Evoluindo na tecnologia." />
-    <meta name="twitter:image" content="https://seusite.com/profile.webp" />
-
-    <!-- Dados Estruturados Schema.org -->
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Ed Wantuil",
-            "url": "https://seusite.com",
-            "image": "https://seusite.com/profile.webp",
-            "sameAs": [
-                "https://www.linkedin.com/in/ed-wantuil/",
-                "https://github.com/ed-wantuil",
-                "https://dev.to/ed-wantuil",
-                "https://www.youtube.com/@ed-wantuil"
-            ],
-            "jobTitle": "Desenvolvedor e Criador de Conteúdo"
-        }
-    </script>
-
-    <!-- TailwindCSS e Lucide -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #2C3E50;
-            color: #D6DBDF;
-        }
-        .avatar-shadow {
-            box-shadow: 0 0 25px rgba(255, 107, 53, 0.4);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .avatar-shadow:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 35px rgba(255, 107, 53, 0.7);
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wantuil | Empresa de software para saúde e serviços</title>
+<meta name="description" content="Site oficial da Wantuil (WANTUIL SERVICOS EM TECNOLOGIA LTDA, Uberaba, MG). Empresa de software que desenvolve sistemas web, apps, automações e integrações para pequenas e médias empresas e presta consultoria em tecnologia.">
+<link rel="canonical" href="https://wantuil.com/"><link rel="alternate" hreflang="pt-BR" href="https://wantuil.com/"><link rel="alternate" hreflang="en" href="https://wantuil.com/en/"><link rel="alternate" hreflang="es" href="https://wantuil.com/es/"><link rel="alternate" hreflang="x-default" href="https://wantuil.com/">
+<meta property="og:site_name" content="Wantuil">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wantuil | Empresa de software para saúde e serviços">
+<meta property="og:description" content="Site oficial da Wantuil (WANTUIL SERVICOS EM TECNOLOGIA LTDA, Uberaba, MG). Empresa de software que desenvolve sistemas web, apps, automações e integrações para pequenas e médias empresas e presta consultoria em tecnologia.">
+<meta property="og:url" content="https://wantuil.com/">
+<meta property="og:image" content="https://wantuil.com/assets/img/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F3347">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://wantuil.com/#organizacao", "name": "Wantuil", "legalName": "WANTUIL SERVICOS EM TECNOLOGIA LTDA", "url": "https://wantuil.com/", "logo": "https://wantuil.com/assets/img/icone-512.png", "taxID": "42.250.859/0001-07", "email": "contato@wantuil.com", "telephone": "+5534992142011", "description": "Site oficial da Wantuil (WANTUIL SERVICOS EM TECNOLOGIA LTDA, Uberaba, MG). Empresa de software que desenvolve sistemas web, apps, automações e integrações para pequenas e médias empresas e presta consultoria em tecnologia.", "address": {"@type": "PostalAddress", "addressLocality": "Uberaba", "addressRegion": "MG", "addressCountry": "BR"}, "founder": {"@type": "Person", "name": "Edmar Wantuil Silva Junior", "alternateName": "Ed Wantuil", "sameAs": ["https://github.com/ed-wantuil", "https://www.linkedin.com/in/ed-wantuil/", "https://www.youtube.com/@ed-wantuil", "https://dev.to/ed-wantuil"]}, "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contato@wantuil.com", "telephone": "+5534992142011", "availableLanguage": ["pt-BR", "en", "es"]}}</script>
+<script src="/assets/site.js" defer></script>
 </head>
-<body class="flex flex-col items-center justify-center min-h-screen px-6">
-
-<!-- Container Principal -->
-<main class="flex flex-col items-center text-center space-y-10 w-full max-w-2xl">
-
-    <!-- Foto de Perfil -->
-    <img src="profile.jpeg" alt="Foto de Ed Wantuil" width="144" height="144" loading="lazy"
-         class="w-36 h-36 rounded-full border-4 border-[#FF6B35] avatar-shadow object-cover" />
-
-    <!-- Nome -->
-    <h1 class="text-5xl md:text-6xl font-extrabold text-white">
-        Ed Wantuil
-    </h1>
-
-    <!-- Subtítulo -->
-    <h2 class="text-xl md:text-2xl font-medium text-gray-300">
-        Criando. Compartilhando. Evoluindo.
-    </h2>
-
-    <!-- Sobre mim -->
-    <section class="max-w-xl text-lg text-gray-300 leading-relaxed">
-        <p>
-            Meu objetivo é compartilhar conhecimento, criar soluções e ajudar outras pessoas a evoluírem na carreira de tecnologia.
-        </p>
-    </section>
-
-    <!-- Links principais -->
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-4 w-full max-w-xl" aria-label="Links principais">
-
-        <a href="https://www.linkedin.com/in/ed-wantuil/" target="_blank" rel="noopener noreferrer"
-           class="flex items-center justify-center gap-3 py-4 text-lg rounded-xl font-semibold shadow-md
-                  bg-[#FF6B35] text-white hover:bg-[#ff814f] focus:ring-4 focus:ring-[#FF6B35]/40 transition"
-           aria-label="Perfil no LinkedIn de Ed Wantuil">
-            <i data-lucide="linkedin" aria-hidden="true"></i> LinkedIn
-        </a>
-
-        <a href="https://github.com/ed-wantuil" target="_blank" rel="noopener noreferrer"
-           class="flex items-center justify-center gap-3 py-4 text-lg rounded-xl font-semibold shadow-md
-                  bg-[#FF6B35] text-white hover:bg-[#ff814f] focus:ring-4 focus:ring-[#FF6B35]/40 transition"
-           aria-label="Perfil no GitHub de Ed Wantuil">
-            <i data-lucide="github" aria-hidden="true"></i> GitHub
-        </a>
-
-        <a href="https://dev.to/ed-wantuil" target="_blank" rel="noopener noreferrer"
-           class="flex items-center justify-center gap-3 py-4 text-lg rounded-xl font-semibold shadow-md
-                  bg-[#FF6B35] text-white hover:bg-[#ff814f] focus:ring-4 focus:ring-[#FF6B35]/40 transition"
-           aria-label="Artigos publicados por Ed Wantuil">
-            <i data-lucide="file-text" aria-hidden="true"></i> Artigos
-        </a>
-
-        <a href="https://www.youtube.com/@ed-wantuil" target="_blank" rel="noopener noreferrer"
-           class="flex items-center justify-center gap-3 py-4 text-lg rounded-xl font-semibold shadow-md
-                  bg-[#FF6B35] text-white hover:bg-[#ff814f] focus:ring-4 focus:ring-[#FF6B35]/40 transition"
-           aria-label="Canal no YouTube de Ed Wantuil">
-            <i data-lucide="youtube" aria-hidden="true"></i> YouTube
-        </a>
+<body class="p-home">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="/" aria-label="Wantuil — página inicial"><svg class="w w-marca" viewBox="0 0 100 100" aria-hidden="true"><polyline class="w-coral" pathLength="1" points="44.5,44 61.5,78 89.5,22" fill="none" stroke="var(--coral)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/><polyline class="w-azul" pathLength="1" points="10.5,44 27.5,78 44.5,44" fill="none" stroke="var(--marinho)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="marca-nome">Wantuil</span></a>
+  <nav class="nav" aria-label="Principal"><ul><li><a href="/produtos/">Produtos</a></li><li><a href="/consultoria/">Consultoria</a></li><li><a href="/codigo-aberto/">Código aberto</a></li><li><a href="/sobre/">Sobre</a></li><li><a href="/contato/">Contato</a></li></ul></nav>
+  <ul class="langs" aria-label="Idioma"><li><a href="/" lang="pt-BR" hreflang="pt-BR" aria-current="true">PT</a></li><li><a href="/en/" lang="en" hreflang="en">EN</a></li><li><a href="/es/" lang="es" hreflang="es">ES</a></li></ul>
+  <a class="btn btn-coral topo-cta" href="/contato/">Fale com a gente</a>
+  <details class="menu"><summary aria-label="Abrir menu"><span></span><span></span></summary>
+    <nav aria-label="Principal"><ul><li><a href="/produtos/">Produtos</a></li><li><a href="/consultoria/">Consultoria</a></li><li><a href="/codigo-aberto/">Código aberto</a></li><li><a href="/sobre/">Sobre</a></li><li><a href="/contato/">Contato</a></li></ul><ul class="langs"><li><a href="/" lang="pt-BR" hreflang="pt-BR" aria-current="true">PT</a></li><li><a href="/en/" lang="en" hreflang="en">EN</a></li><li><a href="/es/" lang="es" hreflang="es">ES</a></li></ul></nav></details>
+</header>
+<main id="conteudo">
+<section class="hero" aria-labelledby="hero-t">
+  <div class="hero-fundo" aria-hidden="true"><svg class="w hero-w" viewBox="0 0 100 100" aria-hidden="true"><polyline class="w-coral" pathLength="1" points="44.5,44 61.5,78 89.5,22" fill="none" stroke="var(--coral)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/><polyline class="w-azul" pathLength="1" points="10.5,44 27.5,78 44.5,44" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="hero-texto">
+    <p class="olho">Empresa de software · Uberaba, MG, Brasil</p>
+    <h1 id="hero-t">Software que tira o trabalho repetitivo <em>da sua frente.</em></h1>
+    <p class="hero-sub">A Wantuil é uma empresa brasileira de software. Criamos produtos próprios e desenvolvemos sistemas web, apps, automações e integrações para pequenas e médias empresas, com foco em saúde e serviços. Também prestamos consultoria em tecnologia.</p>
+    <div class="acoes">
+      <a class="btn btn-coral btn-g" href="#produtos">Conheça os produtos <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn btn-vazado btn-g" href="/contato/">Fale com a gente</a>
     </div>
-
-    <!-- Contato -->
-    <div class="flex flex-col items-center gap-3 mt-8 text-lg" aria-label="Informações de contato">
-        <a href="https://wa.me/5534992142011"
-           class="flex items-center gap-2 hover:text-[#FF6B35] transition"
-           aria-label="WhatsApp de Ed Wantuil">
-            <i data-lucide="phone" aria-hidden="true"></i> (34) 99214-2011
-        </a>
-        <a href="mailto:ed@wantuil.com"
-           class="flex items-center gap-2 hover:text-[#FF6B35] transition"
-           aria-label="E-mail de Ed Wantuil">
-            <i data-lucide="mail" aria-hidden="true"></i> ed@wantuil.com
-        </a>
-    </div>
+  </div>
+  <div class="hero-lista" aria-label="Exemplos de tarefas que os produtos da Wantuil resolvem">
+    <p class="lista-topo"><span>Tarefas que a gente assume</span><span class="lista-cont" aria-hidden="true">4/4</span></p>
+    <ol class="tarefas"><li style="--i:0"><span class="caixa"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tarefa">Pedir a autorização do convênio e avisar o paciente</span><a class="quem" href="#guida">Guida</a></li><li style="--i:1"><span class="caixa"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tarefa">Conciliar a produção com o que a operadora pagou</span><a class="quem" href="#saluslabs">SalusLabs</a></li><li style="--i:2"><span class="caixa"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tarefa">Responder o chamado e atualizar a documentação</span><a class="quem" href="#zelvo">Zelvo</a></li><li style="--i:3"><span class="caixa"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tarefa">Refazer aquela tarefa de toda semana no portal</span><a class="quem" href="#refaz-ai">Refaz Aí</a></li></ol>
+    <p class="lista-fim"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Considere feito.</strong></p>
+  </div>
+  <p class="hero-legal"><strong>WANTUIL SERVICOS EM TECNOLOGIA LTDA</strong><span>CNPJ 42.250.859/0001-07</span><span>Uberaba, MG, Brasil</span><span>Site oficial</span></p>
+</section><div class="faixa" aria-hidden="true"><div class="faixa-trilho"><span>Sistemas web</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Apps</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Automações</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Integrações</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Agentes de IA</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Consultoria</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sistemas web</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Apps</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Automações</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Integrações</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Agentes de IA</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Consultoria</span><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><section class="secao produtos" id="produtos" aria-labelledby="prod-t">
+  <header class="secao-topo"><p class="olho">Produtos</p><h2 id="prod-t">Quatro produtos. <em>Cada um resolve uma tarefa.</em></h2><p>Todos desenvolvidos e mantidos pela Wantuil. O estágio de cada um está indicado: em produção, em desenvolvimento ou experimental.</p></header>
+  <div class="pilha"><article class="produto produto-saluslabs" style="--n:0" id="saluslabs">
+  <div class="produto-texto">
+    <p class="produto-n" aria-hidden="true">01</p>
+    <span class="selo selo-producao"><i></i>Em produção</span>
+    <h3 style="view-transition-name:titulo-saluslabs">SalusLabs</h3>
+    <p class="produto-linha">Conciliação de contas para clínicas.</p>
+    <p>Cruza a produção da clínica com os arquivos TISS das operadoras, aponta as glosas, gera o fechamento de repasse por profissional e ajuda a contestar glosas com redação assistida por IA.</p>
+    <ul class="vistos "><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aponta o que foi produzido e não foi pago</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fecha o repasse de cada profissional</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ajuda a redigir a contestação da glosa</span></li></ul>
+    <div class="acoes"><a class="btn btn-coral" href="/produtos/saluslabs/">Saber mais <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-vazado" href="https://saluslabs.tech" rel="noopener">saluslabs.tech <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+  <figure class="produto-tela"><div aria-hidden="true" class="mock mock-tabela"><div class="mock-topo"><b>Fechamento de março</b><span>conciliação</span></div>
+<table><thead><tr><th>Guia</th><th>Produzido</th><th>Pago</th><th></th></tr></thead><tbody>
+<tr><td>0001</td><td>R$ 320,00</td><td>R$ 320,00</td><td class="ok"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr>
+<tr class="glosa"><td>0002</td><td>R$ 480,00</td><td>R$ 0,00</td><td><span>Glosa</span></td></tr>
+<tr><td>0003</td><td>R$ 150,00</td><td>R$ 150,00</td><td class="ok"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr>
+<tr><td>0004</td><td>R$ 210,00</td><td>R$ 210,00</td><td class="ok"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></td></tr></tbody></table>
+<p class="mock-status"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg> Repasse por profissional fechado</p></div><figcaption>Ilustração da interface, com dados fictícios</figcaption></figure>
+</article><article class="produto produto-guida" style="--n:1" id="guida">
+  <div class="produto-texto">
+    <p class="produto-n" aria-hidden="true">02</p>
+    <span class="selo selo-desenvolvimento"><i></i>Em desenvolvimento</span>
+    <h3 style="view-transition-name:titulo-guida">Guida</h3>
+    <p class="produto-linha">Assistente virtual para a secretaria de clínicas e consultórios.</p>
+    <p>Uma assistente com agentes de IA que cuida de agendamento, autorização de convênio (guias TISS) e solicitação de exames, trabalhando junto com a secretária humana, que continua no comando.</p>
+    <ul class="vistos "><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pede a autorização ao convênio e acompanha a resposta</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Agenda, confirma e remarca com o paciente</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nunca se passa por pessoa nem dá orientação médica</span></li></ul>
+    <div class="acoes"><a class="btn btn-coral" href="/produtos/guida/">Saber mais <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+  <figure class="produto-tela"><div aria-hidden="true" class="mock mock-chat"><div class="mock-topo"><b>Guida</b><span>assistente virtual da clínica</span></div>
+<p class="bal bal-e">Oi! O doutor pediu um exame. Como eu marco?</p>
+<p class="bal bal-d">Olá! Sou a Guida, assistente virtual da clínica. Já pedi a autorização ao seu convênio.</p>
+<p class="mock-status"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg> Autorização aprovada</p>
+<p class="bal bal-d">Tenho três horários: terça 9h, quarta 14h ou sexta 8h.</p>
+<p class="bal bal-e">Quarta, 14h.</p></div><figcaption>Ilustração da interface, com dados fictícios</figcaption></figure>
+</article><article class="produto produto-zelvo" style="--n:2" id="zelvo">
+  <div class="produto-texto">
+    <p class="produto-n" aria-hidden="true">03</p>
+    <span class="selo selo-inicial"><i></i>Em desenvolvimento · fase inicial</span>
+    <h3 style="view-transition-name:titulo-zelvo">Zelvo</h3>
+    <p class="produto-linha">Gestão de trabalho e conhecimento com agentes de IA.</p>
+    <p>Chamados, projetos e base de conhecimento num lugar só, com agentes de IA que resolvem ou ajudam a resolver as demandas e mantêm a documentação viva. Foco inicial em operadoras de saúde.</p>
+    <ul class="vistos "><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Chamados e projetos com agentes trabalhando junto</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Base de conhecimento atualizada com a ajuda de agentes</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pensado para as regras do setor de saúde e a LGPD</span></li></ul>
+    <div class="acoes"><a class="btn btn-coral" href="/produtos/zelvo/">Saber mais <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+  <figure class="produto-tela"><div aria-hidden="true" class="mock mock-chamado"><div class="mock-topo"><b>Chamado 128</b><span>prazo: hoje</span></div>
+<p class="mock-titulo">Beneficiário pede reanálise de uma autorização</p>
+<div class="agente"><b>Agente</b><p>Encontrei a regra na base de conhecimento e montei a resposta. Falta a sua aprovação.</p></div>
+<ul class="mock-tags"><li>Resposta sugerida</li><li>Documentação atualizada</li></ul>
+<p class="mock-status"><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg> Aprovado por você</p></div><figcaption>Ilustração da interface, com dados fictícios</figcaption></figure>
+</article><article class="produto produto-refaz-ai" style="--n:3" id="refaz-ai">
+  <div class="produto-texto">
+    <p class="produto-n" aria-hidden="true">04</p>
+    <span class="selo selo-experimental"><i></i>Experimental</span>
+    <h3 style="view-transition-name:titulo-refaz-ai">Refaz Aí</h3>
+    <p class="produto-linha">Automação de tarefas repetitivas por gravação.</p>
+    <p>Grave uma tarefa num navegador uma vez e depois é só pedir para refazer. Para quem repete toda semana os mesmos cliques num portal ou sistema.</p>
+    <ul class="vistos "><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Grava a tarefa enquanto você faz</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pede confirmação antes de pagar, enviar ou excluir</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Projetado para não gravar senhas no roteiro</span></li></ul>
+    <div class="acoes"><a class="btn btn-coral" href="/produtos/refaz-ai/">Saber mais <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+  <figure class="produto-tela"><div aria-hidden="true" class="mock mock-nav"><div class="mock-topo"><i class="rec"></i><b>Gravando</b><span>portal de um fornecedor</span></div>
+<ol><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Abrir o portal e entrar</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Preencher o formulário do mês</span></li><li><svg class="visto" viewBox="0 0 100 100" aria-hidden="true"><polyline pathLength="1" points="22,52 42,76 80,22" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Baixar o comprovante</span></li></ol>
+<p class="mock-botao">Refaz aí</p></div><figcaption>Ilustração da interface, com dados fictícios</figcaption></figure>
+</article></div>
+</section><section class="secao consultoria" id="consultoria" aria-labelledby="cons-t">
+  <header class="secao-topo"><p class="olho">Consultoria</p><h2 id="cons-t">Tecnologia sob medida para <em>quem tem um negócio para tocar.</em></h2><p>Além dos produtos, desenvolvemos sistemas, automações e integrações para pequenas e médias empresas.</p></header>
+  <ul class="servicos"><li><h3>Sistemas web e apps</h3><p>Painéis, portais e aplicativos feitos para a rotina do seu negócio.</p></li><li><h3>Automações</h3><p>Relatórios, notas fiscais e portais: o que hoje alguém repete toda semana.</p></li><li><h3>Integrações</h3><p>Gestão, financeiro e contabilidade conversando, sem redigitação.</p></li><li><h3>Agentes de IA</h3><p>Assistentes para tarefas administrativas, sempre com uma pessoa responsável.</p></li></ul>
+  <ol class="passos"><li><span class="passo-n">1</span><h3>Entender</h3><p>Conversamos com quem faz o trabalho hoje e medimos onde o tempo vai embora.</p></li><li><span class="passo-n">2</span><h3>Desenhar</h3><p>Propomos a solução mais simples que resolve, com escopo e prazo combinados antes de começar.</p></li><li><span class="passo-n">3</span><h3>Entregar</h3><p>Desenvolvemos em etapas curtas, com você vendo funcionar a cada uma.</p></li><li><span class="passo-n">4</span><h3>Acompanhar</h3><p>Colocamos em uso, treinamos a equipe e seguimos junto depois da entrega.</p></li></ol>
+  <p class="mais"><a class="btn btn-marinho" href="/consultoria/">Ver a consultoria <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</section><section class="secao aberto" id="codigo-aberto" aria-labelledby="ab-t">
+  <header class="secao-topo"><p class="olho">Código aberto e conteúdo</p><h2 id="ab-t">O que a gente aprende, <em>a gente publica.</em></h2><p>Exemplos de código, artigos e vídeos sobre desenvolvimento de software.</p></header>
+  <div class="duas">
+    <div><h3>Repositórios públicos</h3><ul class="repos"><li><a href="https://github.com/ed-wantuil/java-docker-samples" rel="noopener"><code>java-docker-samples</code><span>Exemplo de aplicação Java com Spring e Gradle rodando em Docker.</span></a></li><li><a href="https://github.com/ed-wantuil/java-integration-tests-samples" rel="noopener"><code>java-integration-tests-samples</code><span>Exemplos de testes de integração em Java com JUnit, Spring Boot e Testcontainers.</span></a></li><li><a href="https://github.com/ed-wantuil/k6-load-test-example" rel="noopener"><code>k6-load-test-example</code><span>Exemplo simples de teste de carga com k6.</span></a></li></ul></div>
+    <div><h3>Artigos recentes</h3><ul class="artigos"><li><a href="https://dev.to/ed-wantuil/cloud-sem-falencia-o-minimo-que-voce-precisa-saber-de-finops-8ao" rel="noopener"><time datetime="2026-01-12">2026</time><span>Cloud Sem Falência: O mínimo que você precisa saber de FinOps</span></a></li><li><a href="https://dev.to/ed-wantuil/java-25-tudo-que-mudou-desde-o-java-21-em-um-guia-pratico-1b5n" rel="noopener"><time datetime="2025-09-28">2025</time><span>Java 25: tudo que mudou desde o Java 21 em um guia prático</span></a></li><li><a href="https://dev.to/ed-wantuil/seu-sistema-esta-pronto-pro-pico-ou-vai-abandonar-o-usuario-quando-mais-precisar-4ogb" rel="noopener"><time datetime="2025-09-21">2025</time><span>Seu Sistema Está Pronto pro Pico ou Vai Abandonar o Usuário Quando Mais Precisar?</span></a></li><li><a href="https://dev.to/ed-wantuil/10-passos-para-conduzir-um-pos-mortem-que-realmente-evita-novos-incidentes-4795" rel="noopener"><time datetime="2025-09-14">2025</time><span>10 Passos Para Conduzir um Pós-Mortem Que Realmente Evita Novos Incidentes</span></a></li></ul></div>
+  </div>
+  <p class="mais"><a class="btn btn-marinho" href="/codigo-aberto/">Ver tudo <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</section><section class="secao sobre" id="sobre" aria-labelledby="sob-t">
+  <header class="secao-topo"><p class="olho">Sobre</p><h2 id="sob-t">Uma empresa de software <em>de Uberaba, Minas Gerais.</em></h2></header>
+  <div class="duas">
+    <div class="sobre-texto"><p>A Wantuil (WANTUIL SERVICOS EM TECNOLOGIA LTDA) desenvolve soluções de tecnologia para pequenas e médias empresas, com foco em saúde e serviços, e presta consultoria em tecnologia.</p><p>Este é o site oficial da empresa. Aqui estão os nossos produtos, os serviços que prestamos e os canais de contato.</p>
+      <figure class="fundador"><img src="/profile.jpeg" width="96" height="96" alt="Foto de Ed Wantuil, fundador da Wantuil" loading="lazy" decoding="async">
+        <figcaption><strong>Edmar Wantuil Silva Junior</strong><span>Ed Wantuil · fundador e responsável</span></figcaption></figure>
+      <p class="mais"><a class="btn btn-marinho" href="/sobre/">Conhecer a empresa <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div>
+    <div><dl class="ficha"><div><dt>Razão social</dt><dd>WANTUIL SERVICOS EM TECNOLOGIA LTDA</dd></div><div><dt>Marca</dt><dd>Wantuil</dd></div><div><dt>CNPJ</dt><dd>42.250.859/0001-07</dd></div><div><dt>Sede</dt><dd>Uberaba, MG, Brasil</dd></div><div><dt>Fundador e responsável</dt><dd>Edmar Wantuil Silva Junior (Ed Wantuil)</dd></div><div><dt>E-mail</dt><dd><a href="mailto:contato@wantuil.com">contato@wantuil.com</a></dd></div><div><dt>Telefone e WhatsApp</dt><dd><a href="tel:+5534992142011">+55 34 99214-2011</a></dd></div><div><dt>Atividade</dt><dd>Desenvolvimento de software e consultoria em tecnologia</dd></div></dl></div>
+  </div>
+</section><section class="fecho" id="contato" aria-labelledby="fecho-t">
+  <svg class="w fecho-w" viewBox="0 0 100 100" aria-hidden="true"><polyline class="w-coral" pathLength="1" points="44.5,44 61.5,78 89.5,22" fill="none" stroke="var(--coral-claro)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/><polyline class="w-azul" pathLength="1" points="10.5,44 27.5,78 44.5,44" fill="none" stroke="#fff" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <p class="olho">Contato</p>
+  <h2 id="fecho-t">Tem uma tarefa que não devia mais <em>depender de você?</em></h2>
+  <p class="fecho-sub">Conte o que toma o tempo da sua equipe. A gente responde com um caminho.</p>
+  <div class="acoes">
+    <a class="btn btn-coral btn-g" href="mailto:contato@wantuil.com">contato@wantuil.com <svg class="seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="btn btn-vazado btn-g" href="https://wa.me/5534992142011" rel="noopener">WhatsApp +55 34 99214-2011</a>
+  </div>
+</section>
 </main>
-
-<!-- Inicializar Ícones -->
-<script>
-    lucide.createIcons();
-</script>
-
+<footer class="rodape">
+  <div class="rodape-topo">
+    <div class="rodape-marca"><a class="marca" href="/"><svg class="w w-marca" viewBox="0 0 100 100" aria-hidden="true"><polyline class="w-coral" pathLength="1" points="44.5,44 61.5,78 89.5,22" fill="none" stroke="var(--coral-claro)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/><polyline class="w-azul" pathLength="1" points="10.5,44 27.5,78 44.5,44" fill="none" stroke="#fff" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="marca-nome">Wantuil</span></a>
+      <p class="slogan">Considere feito.</p></div>
+    <nav aria-label="Site"><h2>Site</h2><ul><li><a href="/produtos/">Produtos</a></li><li><a href="/consultoria/">Consultoria</a></li><li><a href="/codigo-aberto/">Código aberto</a></li><li><a href="/sobre/">Sobre</a></li><li><a href="/contato/">Contato</a></li><li><a href="/blog/">Blog</a></li></ul></nav>
+    <nav aria-label="Produtos"><h2>Produtos</h2><ul><li><a href="/produtos/saluslabs/">SalusLabs</a></li><li><a href="/produtos/guida/">Guida</a></li><li><a href="/produtos/zelvo/">Zelvo</a></li><li><a href="/produtos/refaz-ai/">Refaz Aí</a></li></ul></nav>
+    <div><h2>Contato</h2><ul>
+      <li><a href="mailto:contato@wantuil.com">contato@wantuil.com</a></li>
+      <li><a href="tel:+5534992142011">+55 34 99214-2011</a></li>
+      <li><a href="https://wa.me/5534992142011" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://github.com/ed-wantuil" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/ed-wantuil/" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@ed-wantuil" rel="noopener">YouTube</a></li></ul></div>
+  </div>
+  <address class="legal">
+    <p><strong>WANTUIL SERVICOS EM TECNOLOGIA LTDA</strong> · CNPJ 42.250.859/0001-07</p>
+    <p>Sede: Uberaba, MG, Brasil · Fundador e responsável: Edmar Wantuil Silva Junior</p>
+    <p>Contato: <a href="mailto:contato@wantuil.com">contato@wantuil.com</a> · <a href="tel:+5534992142011">+55 34 99214-2011</a></p>
+  </address>
+  <p class="direitos">© 2026 WANTUIL SERVICOS EM TECNOLOGIA LTDA. Todos os direitos reservados. · <a href="/privacidade/">Política de privacidade</a></p>
+</footer>
+<div class="progresso" aria-hidden="true"><svg class="w " viewBox="0 0 100 100" aria-hidden="true"><polyline class="w-coral" pathLength="1" points="44.5,44 61.5,78 89.5,22" fill="none" stroke="var(--coral)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/><polyline class="w-azul" pathLength="1" points="10.5,44 27.5,78 44.5,44" fill="none" stroke="var(--marinho)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 </body>
 </html>
